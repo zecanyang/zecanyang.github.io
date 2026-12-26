@@ -428,6 +428,32 @@
     ]
   },
   {
+    "title": "Toward Effective, Efficient, and Trustworthy Hierarchical Q-Learning Agents for Dynamic Barrier Scheduling and Recovery in IoT Networks",
+    "authors": [
+      "Yixuan Geng",
+      "Laurence T. Yang",
+      "Zecan Yang",
+      "Honglu Zhao",
+      "Linsong Shan"
+    ],
+    "venue": "IEEE Internet of Things Journal",
+    "year": 2026,
+    "type": "journal",
+    "paper": "https://ieeexplore.ieee.org/document/11703642",
+    "highlight": false,
+    "tags": [
+      "CCF C期刊",
+      "中科院二区",
+      "JCR Q1",
+      "IF 8.7"
+    ],
+    "category": "co-author",
+    "selected": false,
+    "topics": [
+      "Spatio-Temporal & Network Data Analysis"
+    ]
+  },
+  {
     "title": "Based on Tensor Core Sparse Kernels Accelerating Deep Neural Networks",
     "authors": [
       "Shijie Lv",
